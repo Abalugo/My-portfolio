@@ -1,0 +1,82 @@
+body{
+    margin: 0;
+    text-align: center;
+    font-family: "Merriweather", serif;
+    background-color: #307c63;
+}
+
+h1{
+    margin: 50px auto 0 auto;
+    font-family: "Sacramento", cursive;
+    font-size: 90px;
+}
+
+h2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+}
+
+h3{
+    font-family: "Montserrat", sans-serif;
+
+}
+
+
+.top-container{
+    background-color: #307c63
+;
+    position: relative;
+    padding-top: 100px;
+}
+.middle-container{
+    
+}
+
+.bottom-container{
+}
+.profile{
+    margin-top: 50px;
+}
+.top-cloud{
+    position: absolute;
+    right: 300px;
+    top: 50px;
+
+}
+.bottom-cloud{
+    position: absolute;
+    left: 300px;
+    bottom: 300px;
+}
+
+.navbar {
+    background-color: #307c63; /* Dark background */
+    padding: 15px;
+}
+
+.nav-links {
+    list-style: none; /* Removes bullet points */
+    display: flex; /* Makes the list a flex container */
+    justify-content: center; /* Aligns items to the right */
+    gap: 20px; /* Adds space between links */
+}
+
+.nav-links a {
+    color: #66BFBF; /* Link color */
+    text-decoration: none; /* Removes underline from links */
+    padding: 8px 16px;
+    transition: background-color 0.3s; /* Smooth transition on hover */
+}
+
+.nav-links a:hover {
+    background-color: white; /* Background color on hover */
+    border-radius: 5px;
+}
+
+/* Optional: For smaller screens, stack the menu items vertically */
+@media (max-width: 600px) {
+    .nav-links {
+        flex-direction: column; /* Stack items vertically */
+        align-items: center; /* Center items horizontally */
+    }
+}
